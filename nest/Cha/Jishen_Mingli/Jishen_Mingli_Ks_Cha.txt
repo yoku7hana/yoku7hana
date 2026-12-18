@@ -1,0 +1,45 @@
+Jishen Mingli
+机神明理
+--------------------
+
+# INFORMATIONS
+----------
+
+## name
+- en Jishen Mingli
+- zh 机神明理
+----------
+
+## surname
+- en Jishen
+- zh 机神
+----------
+
+## ailas
+1. 明理
+----------
+
+## descriptions
+
+----------
+
+## comments
+--------------------
+
+# FEATURES
+
+## gender
+- female
+----------
+
+## ancestry
+- human
+--------------------
+
+# RELATIONSHIPS
+
+## 
+-
+--------------------
+
+

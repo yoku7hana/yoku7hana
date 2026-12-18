@@ -1,0 +1,81 @@
+--------------------
+# Express Way Require
+# 具备快速路
+
+Wo 西风外环 West Wind Outter Ring
+Wi 西风内环 West Wind Inner Ring
+
+No 北风外环 North Wind Outter Ring
+Ni 北风内环 North Wind Inner Ring
+
+Eo 东风外环 East Wind Outter Ring
+Ei 东风内环 East Wind Inner Ring
+
+So 南风外环 South Wind Outter Ring
+Si 南风内环 South Wind Inner Ring
+
+Hz 地平路 Horizon Road
+Bf 昭穹路 Bright Firmament Road
+Gs 金泉路 Golden Spring Boulevard
+Ms 季风路 Monsoon Road
+Me 中土大道 Middle Earth Avenue
+
+--------------------
+# Main
+# 主要
+
+Ca 创造路 Creative Street
+Lp 长原路 Long Plain Street
+Sl 海平路 Sea Level Street
+Ch 化学路 Chemistry Street
+
+Lf 长萩路 Long Fall Street
+Sr 银岭路 Silver Ridge Street
+Sn 卷柏路 Selaginella Street
+Rm 矜山路 Restraining Mountain Street
+Su 天大路 Skyfur Street 
+
+Mr 涂河路 Mud River Street
+Dr 远江路 Distant River Street
+
+Wr 风栖路 Wind Roost Street
+Gr 金河路 Golden River Boulevard
+
+Sc 天爪路 Sky Claw Street
+Wt 风牙路 Wind Teeth Street
+
+Ls 山川路 Landscape Street
+Gg 难晖路 Grim Glow Street
+
+Lr 文学路 Literature Street
+Dm 双月路 Double Moon Street
+
+Hl 家园路 Homeland Street
+Ch 绯桢山路 Crimson Hardwood Hill Street
+
+Dw 启明路 Dawn Street
+
+
+众生路
+
+Fb 飞鸟大道 Flying Bird Avenue
+
+Tn 理工大道 Technology Avenue
+
+Srl 天启大道 Sky-Revelation Avenue
+
+Vcd 苍鼎路 Vast Cauldron Street
+Vcp 苍都路 Vast Capital Street
+
+Tm 明天路 Tomorrow Street
+
+Sm 天月路 Sky-Moon Street
+
+Sut 天上路 Sky-Uptown Street
+
+Skn 天新公路 Sky-New 
+
+Ns 新天路 New-Sky Street
+
+
+

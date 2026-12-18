@@ -1,0 +1,47 @@
+An Na
+安奈
+--------------------
+
+# IMFORMATIONS
+
+## name
+- en An Na
+- zh 安奈
+----------
+
+## surname
+- en An
+- zh 安
+----------
+
+## ailas
+1.
+----------
+
+## descriprions
+
+----------
+
+## comments
+
+--------------------
+
+# FEATURES
+
+## gender
+- female
+----------
+
+## 种族
+- human
+--------------------
+
+# 关系
+
+## younger sister
+- An Qi 安琪
+----------
+
+## aunt
+- An Li 安莉(mother's younger sister)
+--------------------

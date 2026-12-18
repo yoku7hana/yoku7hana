@@ -1,0 +1,115 @@
+physical 物理
+capability 能力
+knowledge 知识
+metaphysical 形而上
+
+---------------
+# 身体
+----------
+年龄 Age
+寿命 Lifespan
+发长 Hair
+身高 Height
+体重 Weight
+体型 Build
+体毛浓密度 Body Hair Density
+皮肤粗糙度 Skin Roughness
+
+# 身体机能
+----------
+生命力 Vitality
+体能 Strength
+体力 Stamina
+耐性 Tolerance
+速度 Celerity
+敏捷 Agility
+恢复力 Recovery
+适应度 Adaptability
+食量 Appetite
+睡眠需求 Sleep Need
+视力 Vision
+听力 Hearing
+嗅觉 Smell
+---------------
+## 耐性细分
+----------
+炎热耐性 Heat Tolerance
+寒冷耐性 Cold Tolerance
+潮湿耐性 Humidity Tolerance
+干燥耐性 Dryness Tolerance
+毒素耐性 Poison Tolerance
+疼痛耐性 Pain Tolerance
+---------------
+# 力量
+----------
+灵能 Dawa Power
+魔能 Mana Power
+灵力容量 Dawa Capacity
+魔力容量 Mana Capacity
+精华容量 Amrita Capacity
+精力转化 Energy Conversion
+灵能转化 Dawa Conversion
+魔力转化 Mana Conversion
+灵力回复 Dawa Regeneration
+魔力回复 Mana Regeneration
+物理抗性 Physical Resistance
+灵力抗性 Dawa Resistance
+魔力抗性 Mana Resistance
+正常度 Normality
+---------------
+# 身体机能
+----------
+生命力 Vitality
+体能 Strength
+体力 Stamina
+耐性 Tolerance
+速度 Celerity
+敏捷 Agility
+恢复力 Recovery
+适应度 Adaptability
+食量 Appetite
+睡眠需求 Sleep Need
+视力 Vision
+听力 Hearing
+嗅觉 Smell
+---------------
+## 耐性细分
+----------
+炎热耐性 Heat Tolerance
+寒冷耐性 Cold Tolerance
+潮湿耐性 Humidity Tolerance
+干燥耐性 Dryness Tolerance
+毒素耐性 Poison Tolerance
+疼痛耐性 Pain Tolerance
+---------------
+# 力量
+----------
+灵能 Dawa Power
+魔能 Mana Power
+灵力容量 Dawa Capacity
+魔力容量 Mana Capacity
+精华容量 Amrita Capacity
+精力转化 Energy Conversion
+灵能转化 Dawa Conversion
+魔力转化 Mana Conversion
+灵力回复 Dawa Regeneration
+魔力回复 Mana Regeneration
+物理抗性 Physical Resistance
+灵力抗性 Dawa Resistance
+魔力抗性 Mana Resistance
+正常度 Normality
+---------------
+# 主观
+----------
+
+命运 Fate
+业力 Karma
+
+意志力 Willpower
+信仰 Faith
+态度 Attitude
+道德倾向 Morality
+感性程度 Sensitivity
+理性程度 Rationality
+直觉 Intuition
+

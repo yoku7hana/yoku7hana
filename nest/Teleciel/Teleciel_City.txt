@@ -1,0 +1,80 @@
+Skyfur City
+天远市
+
+
+districts 区划
+
+    * urban area *
+
+    Golden Spring 金泉
+    Righteousness Percolate 沁义
+    Long Plain 长原
+    Double Moon 双月
+    Curve Moon City 腕城
+
+    * development area *
+
+    Sky East 天东
+    Tree Planting 植树
+    Osmanthus Fragrance 桂薰
+
+    * suburb *
+
+    Long Told 长语
+    Nymphoides Glow 荇晖
+    New Sky 新天
+    Ridge Moon 岭月
+    Uptown 上城
+    Triangle 三角
+
+
+Road 道路
+
+    * High Way *
+
+    机场高速
+    天远高速
+    
+    * Exprss Way *
+
+    West Wind Inner Ring 西风内环
+    North Wind Inner Ring 北风内环
+    East Wind Inner Ring 东风内环
+    South Wind Inner Ring 南风内环
+    West Wind Outer Ring 西风外环
+    North Wind Outer Ring 北风外环
+    East Wind Outer Ring 东风外环
+    South Wind Outer Ring 南风外环
+    Middle Earth Avenue 中土大道
+    Horizon Road 地平路
+    Hazy Distance Road 胧远路
+    Monsoon Road 季风路
+    Golden Spring Boulevard 金泉路
+    
+    * Main *
+    
+    E-W
+
+    Dawn Street 启明路
+
+    S-N
+
+    Long Catalpa Street 长萩路
+    银岭路
+    卷柏路
+    矜山路
+    天大路
+    风牙路-天爪路
+    难晖路-山川路
+    双月路-文学路
+    绯桢山路-家园路
+    明天路
+    众生西路
+    众生路
+    金河南路
+    风栖南路
+    
+
+
+     
+    
