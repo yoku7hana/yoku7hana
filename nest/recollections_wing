@@ -1,0 +1,190 @@
+追想翅膀
+
+主人公 机神明理
+
+安由
+
+地点
+
+甲虏河
+
+沁义地区
+
+甲虏河修道院 以七角星为标志
+
+器灵
+
+存档方式 1
+时间女神的雕像 + 双翼的怀表
+
+存档方式 2
+明理的日记本
+
+存档方式 3
+回忆
+
+B
+
+明理捡到一个奇怪的瓶子，而且它似乎来自于未来。
+
+当她意外将它打开，里面的东西飞出来进入了她的身体
+
+她发现自己正在被令一副灵魂占据，她的头发开始变黄，后背长出了双翼
+
+一位神秘的巫婆告诉她，她释放了一具来自两千年后被封印起来的鬼魂，为了压制它的力量，
+封印的执行者将这鬼魂的意志和记忆分别存放于不同的地方，以此来破坏它的自我意识。
+
+如果明理要解除诅咒，她必须找到其余存放记忆的罐子，恢复她的完整意识，然后劝说她离开她的身体。
+
+C
+
+Recollection_s_Wing
+
+追想翅膀
+
+明理
+
+在现实世界中找到特定的开关，开启里世界，是现实世界的另一个版本
+
+有公园，博物馆，商场这些地方，现实世界中去其他地方需要花钱，要赚钱
+
+时间先是限定在七月和八月，第一次通关游戏之后，时间将会重新开始流动？
+
+D
+
+时代之间 异度 A place between
+
+时代之国 异国 Age land
+
+清雨梦 星之魔法
+
+可以令天青丸附身被击晕的敌人，然后和明理并肩战斗
+
+进入时代之间，马路上的车会变成长着各种生物的头的怪物，并且提供站立的平台
+
+站立在不同头的怪物上有不同的效果
+    牛头车 所有单位体能提升
+    马头车 所有单位体力提升
+    人头车 所有单位精力回复提升
+    羊头车 所有单位灵力回复提升
+
+七月和八月的循环
+
+成就 久违的秋天
+
+从永不完结的暑假中逃脱
+
+背叛者
+
+Spiritual Artifact 灵器
+
+Ritual Objects 法器
+
+Armored Captive River 甲虏河
+
+Amrita 灵魂精华
+
+Soul Urn 魂瓮
+
+000 " Name " " 名字 "
+    gender: ( female | male )
+    race: " text " " 文本 "
+    ancestry: " text " " 文本 "
+    birthday: yyyy / mm / dd
+    height：( 1~12 )
+    weight: ( 1~12 )
+    eye color：" color " " 颜色 "
+    hair length：( 1~12 )
+    hair color: " color " " 颜色 "
+    description: " 文本 "
+    comment: " 文本 "
+    relationship:
+        1. " relation 关系 > Name 人名 "
+
+000 "Name" "名字"
+    性别: ( female | male )
+    种族: " text " " 文本 "
+    血统: " text " " 文本 "
+    生日: yyyy / mm / dd
+    身高：( 1~12 )
+    体重: ( 1~12 )
+    眼睛颜色：" color " " 颜色 "
+    头发长度：( 1~12 )
+    头发颜色: " color " " 颜色 "
+    描述: " 文本 "
+    注释: " 文本 "
+    关系:
+        1. " relation 关系 > Name 人名 "
+
+001 Jishen Mingli 机神明理
+    gender: female
+    race: human 人类
+    ancestry: Jishen 机神
+    birthday: 2010 / mm / dd
+    height：1~12
+    weight: 1~12
+    eye color：yellow 黄色
+    hair length：1~12
+    haircolor: green 绿色
+    description: 一位17岁的少女
+    comment:
+    relationship:
+        1. " relation 关系 > Name 人名 "
+
+002 Tian Qingwan 天青丸
+    gender: male
+    race: spiritual organism 灵体生物
+    ancestry: Qingwan 青丸
+    birthday: yyyy / mm / dd
+    height：( 1~12 )
+    weight: ( 1~12 )
+    body color：blue 蓝色
+    description: " 文本 "
+    comment: " 文本 "
+    relationship:
+        1. " relation 关系 > Name 人名 "
+
+003 Chen Yumeng 陈雨梦
+
+
+
+004 An You 安由
+    gender: female
+    race: human 人类 -> half monster half human 半妖半人类
+    ancestry: " text " " 文本 "
+    birthday: yyyy / mm / dd
+    height：( 1~12 )
+    weight: ( 1~12 )
+    eye color：" color " " 颜色 "
+    hair length：( 1~12 )
+    hair color: " color " " 颜色 "
+    description: " 文本 "
+    comment: " 文本 "
+    relationship:
+        1. " relation 关系 > Name 人名 "
+
+
+000 " Name " " 名称 "
+    length: ( 1~12 )
+    height：( 1~12 )
+    size: ( 1~12 )
+    weight: ( 1~12 )
+    description: "文本"
+    comment: "文本"
+    owner:
+        1. "relation 关系 > Name 人名"
+
+000 "Name" "名称"
+    性别: "female | male"
+    种族: "text" "文本"
+    血统: "text" "文本"
+    生日: yyyy / mm / dd
+    长度："1~12"
+    大小: "1~12"
+    眼睛颜色："color" "颜色"
+    头发长度："1~14"
+    头发颜色: "color" "颜色"
+    描述: "文本"
+    注释: "文本"
+    持有者:
+        1. "Name 人名"
