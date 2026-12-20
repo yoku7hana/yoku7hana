@@ -1,9 +1,10 @@
 decision 决定表
-Afterglow on the River 江上的晚霞
+Afterglow on the Lake 湖畔的晚霞
 ====================
 d1
 霞远坠楼
 霞远不会太快回来
+霞远不再回学校
 ______________________________
 d2
 ALUNA 系列生物技术的统称
