@@ -303,6 +303,6 @@ q79
 Weak by Nature 1 Afterglow on the Lake 天生软弱 1 星落湖余晖
 
 q80
-Weak by Nature \ Afterglow: Where the Stars Fell
-天生软弱 \ 星落湖余晖
+Weak by Nature / Afterglow: Where the Stars Fell
+天生软弱 / 星落湖余晖
 《天生软弱》是像《生化危机》一样的一个系列的名称，这整一部《星落湖余晖》准备全部写霞远和千阳的故事，以及写完成，下一部就是其他人物了，但主题还是生物科幻。
