@@ -1,3 +1,6 @@
+A Collection of Telemakros Stories / Moonson
+长远之地故事集 / 月岚
+
 Moonson
 月岚
 
