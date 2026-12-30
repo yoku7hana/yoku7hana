@@ -1,10 +1,10 @@
 A Collection of Telemakros Stories
 长远之地故事集
 
-缩写
 CTS
 cts
 
+古代传说故事，中世纪奇幻
 
 List 列表
 ====================

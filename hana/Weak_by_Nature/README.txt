@@ -1,7 +1,6 @@
 Weak by Nature
 天生软弱
 
-缩写
 WBN
 wbn
 
